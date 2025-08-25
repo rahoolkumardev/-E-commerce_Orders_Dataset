@@ -1,0 +1,501 @@
+order_id,customer_id,customer_name,country,product_id,product_name,category,quantity,price,order_date
+1,185,Mrs. Tiffany Williams,Germany,P005,Laptop Dell XPS,Electronics,2,1200,2025-02-28
+2,186,Derrick Lopez,India,P004,Jeans,Fashion,3,40,2023-11-26
+3,189,Michael Newton,Australia,P009,Apples (1kg),Grocery,1,3,2024-09-02
+4,136,Kelly Wang,Pakistan,P015,Refrigerator,Home Appliance,4,700,2025-01-01
+5,135,Tyler Anderson,UK,P012,Backpack,Fashion,4,60,2025-08-22
+6,130,Joseph Ross,Germany,P002,Samsung Galaxy S22,Electronics,1,850,2025-01-07
+7,116,William Cook,Australia,P012,Backpack,Fashion,4,60,2025-06-18
+8,191,John Moody,Canada,P014,Smartwatch,Electronics,2,200,2025-05-22
+9,178,Crystal Butler,UK,P010,Milk (1L),Grocery,4,2,2023-09-14
+10,185,Justin Harrison,Pakistan,P015,Refrigerator,Home Appliance,1,700,2025-06-01
+11,187,Angela Nichols,Australia,P003,T-Shirt,Fashion,2,25,2023-10-15
+12,143,Stacy Wells,UK,P012,Backpack,Fashion,5,60,2023-11-13
+13,197,Dale Robinson,USA,P011,Shoes Nike,Fashion,1,90,2023-12-11
+14,129,Hannah Cardenas,Australia,P012,Backpack,Fashion,5,60,2025-08-19
+15,188,Brian Mills,Pakistan,P010,Milk (1L),Grocery,2,2,2024-02-25
+16,103,Julie Townsend,USA,P002,Samsung Galaxy S22,Electronics,3,850,2024-01-12
+17,130,Sarah Thomas,Canada,P014,Smartwatch,Electronics,2,200,2023-10-17
+18,129,James Martinez,Pakistan,P010,Milk (1L),Grocery,2,2,2024-02-01
+19,163,Brian Hamilton,Germany,P006,Headphones Sony,Electronics,1,150,2025-01-05
+20,110,Janet Morales,Australia,P013,Tablet iPad,Electronics,2,600,2024-07-10
+21,169,Emily Taylor,Australia,P007,Coffee Maker,Home Appliance,4,80,2024-07-24
+22,161,Joseph Friedman,Australia,P010,Milk (1L),Grocery,5,2,2024-11-23
+23,142,Jeffery Gentry,Germany,P009,Apples (1kg),Grocery,4,3,2024-12-13
+24,146,Sherry Mccoy,USA,P013,Tablet iPad,Electronics,3,600,2025-02-24
+25,165,Shawn Duncan,UK,P005,Laptop Dell XPS,Electronics,2,1200,2025-06-08
+26,103,Dennis Torres,UK,P003,T-Shirt,Fashion,4,25,2025-07-05
+27,143,Cassandra White,Germany,P013,Tablet iPad,Electronics,5,600,2024-07-07
+28,121,Meghan Cruz,Canada,P011,Shoes Nike,Fashion,5,90,2024-05-08
+29,191,Mary Carey,Australia,P001,iPhone 13,Electronics,5,999,2024-07-30
+30,186,David Phillips,India,P003,T-Shirt,Fashion,4,25,2025-04-18
+31,129,Geoffrey Hunt,Australia,P006,Headphones Sony,Electronics,2,150,2024-11-25
+32,119,James Lewis,Canada,P007,Coffee Maker,Home Appliance,2,80,2023-11-18
+33,161,Andrew Brown,Germany,P013,Tablet iPad,Electronics,4,600,2023-08-28
+34,182,Laurie Browning,Germany,P010,Milk (1L),Grocery,4,2,2024-05-06
+35,115,Michelle Tanner,Australia,P014,Smartwatch,Electronics,2,200,2025-04-03
+36,162,Melinda Webb,UK,P002,Samsung Galaxy S22,Electronics,4,850,2025-07-17
+37,135,Claire Rodriguez,India,P004,Jeans,Fashion,3,40,2025-01-26
+38,188,Suzanne Briggs,UK,P012,Backpack,Fashion,3,60,2024-02-01
+39,100,Edward Williams,USA,P002,Samsung Galaxy S22,Electronics,3,850,2024-08-01
+40,190,Justin Beard,Pakistan,P005,Laptop Dell XPS,Electronics,5,1200,2024-02-28
+41,144,Victoria Williams,USA,P010,Milk (1L),Grocery,1,2,2023-12-15
+42,190,Zachary Adams,Australia,P015,Refrigerator,Home Appliance,5,700,2024-10-29
+43,125,April Curry,USA,P010,Milk (1L),Grocery,3,2,2024-06-04
+44,181,Jose Harris,Pakistan,P001,iPhone 13,Electronics,2,999,2024-06-19
+45,171,Megan Shelton,Canada,P011,Shoes Nike,Fashion,1,90,2023-12-04
+46,152,Adam Webb,Canada,P006,Headphones Sony,Electronics,4,150,2024-04-30
+47,159,Karen Brown,UK,P010,Milk (1L),Grocery,2,2,2023-12-21
+48,154,Madison Todd,Canada,P012,Backpack,Fashion,4,60,2024-02-24
+49,194,Emily Brown,Germany,P003,T-Shirt,Fashion,2,25,2025-08-12
+50,113,Lawrence Stanley,Pakistan,P003,T-Shirt,Fashion,2,25,2024-09-30
+51,101,Laura Morgan,USA,P007,Coffee Maker,Home Appliance,4,80,2023-11-14
+52,186,Roberto Garcia,Australia,P005,Laptop Dell XPS,Electronics,2,1200,2024-03-08
+53,153,Mrs. Allison Decker,Canada,P009,Apples (1kg),Grocery,5,3,2024-07-29
+54,151,Tonya Brown,Australia,P005,Laptop Dell XPS,Electronics,1,1200,2025-03-24
+55,196,Kim Morris,Pakistan,P015,Refrigerator,Home Appliance,4,700,2025-05-31
+56,186,Ralph May,Australia,P004,Jeans,Fashion,4,40,2025-03-03
+57,140,Jeffrey Greene,Pakistan,P006,Headphones Sony,Electronics,3,150,2024-07-17
+58,159,Lori Smith,Canada,P010,Milk (1L),Grocery,2,2,2024-11-01
+59,101,Mr. Matthew Sanchez,UK,P012,Backpack,Fashion,1,60,2023-10-21
+60,110,Kevin Alexander,Pakistan,P015,Refrigerator,Home Appliance,3,700,2023-11-28
+61,110,Chris Nicholson,UK,P004,Jeans,Fashion,5,40,2025-04-27
+62,160,Beth Fox,Germany,P007,Coffee Maker,Home Appliance,5,80,2024-09-04
+63,171,Julian Mcneil,UK,P014,Smartwatch,Electronics,2,200,2025-02-13
+64,194,Alicia Banks,Canada,P004,Jeans,Fashion,3,40,2023-11-08
+65,129,Eric Tyler,USA,P012,Backpack,Fashion,4,60,2025-08-23
+66,112,Keith Lee,Australia,P012,Backpack,Fashion,4,60,2025-03-15
+67,104,Caroline Foley,Australia,P012,Backpack,Fashion,1,60,2025-04-25
+68,169,Angela Weiss,USA,P002,Samsung Galaxy S22,Electronics,3,850,2023-10-01
+69,139,Olivia Mendez,USA,P009,Apples (1kg),Grocery,5,3,2023-09-30
+70,174,Joseph Gomez,Canada,P010,Milk (1L),Grocery,2,2,2025-06-01
+71,184,Christopher Green,Germany,P015,Refrigerator,Home Appliance,2,700,2025-03-04
+72,164,Walter Adams,USA,P012,Backpack,Fashion,4,60,2024-01-01
+73,189,Edward Lucas,USA,P014,Smartwatch,Electronics,2,200,2024-07-12
+74,179,Amber Lawrence,Canada,P006,Headphones Sony,Electronics,1,150,2025-08-23
+75,166,Kenneth Glover,Germany,P009,Apples (1kg),Grocery,5,3,2024-02-22
+76,181,Samantha Martinez,USA,P002,Samsung Galaxy S22,Electronics,1,850,2023-10-26
+77,118,Judy Novak,USA,P003,T-Shirt,Fashion,1,25,2023-09-07
+78,181,Monica Martinez,UK,P011,Shoes Nike,Fashion,1,90,2025-02-05
+79,137,Samantha Henderson,Australia,P009,Apples (1kg),Grocery,4,3,2024-07-04
+80,199,Heather Norris,Pakistan,P007,Coffee Maker,Home Appliance,1,80,2023-09-05
+81,100,Veronica Scott,Pakistan,P004,Jeans,Fashion,1,40,2024-04-29
+82,164,Chelsea Farley,UK,P002,Samsung Galaxy S22,Electronics,3,850,2024-08-05
+83,176,Eric Marshall,Germany,P001,iPhone 13,Electronics,2,999,2025-02-22
+84,174,Andrew Turner,India,P012,Backpack,Fashion,3,60,2023-09-30
+85,144,Anthony Schneider Jr.,Pakistan,P012,Backpack,Fashion,2,60,2024-12-05
+86,179,Jacob Ford,Australia,P006,Headphones Sony,Electronics,3,150,2024-08-20
+87,141,Andrea Williams,UK,P007,Coffee Maker,Home Appliance,3,80,2024-08-02
+88,132,Anna Maldonado,UK,P006,Headphones Sony,Electronics,4,150,2024-03-25
+89,118,Rachel Dillon,India,P009,Apples (1kg),Grocery,2,3,2025-02-09
+90,102,Barbara Young,Germany,P013,Tablet iPad,Electronics,1,600,2024-07-17
+91,139,Roberto Smith,India,P002,Samsung Galaxy S22,Electronics,2,850,2025-05-13
+92,131,Richard Bass,Pakistan,P012,Backpack,Fashion,5,60,2023-10-03
+93,155,Douglas Lin,Canada,P013,Tablet iPad,Electronics,1,600,2024-08-26
+94,148,Joseph Espinoza,Canada,P010,Milk (1L),Grocery,2,2,2024-09-02
+95,200,Mr. Evan Jackson,Pakistan,P014,Smartwatch,Electronics,2,200,2024-11-27
+96,119,Shelia Crawford,India,P013,Tablet iPad,Electronics,3,600,2024-11-12
+97,173,Lisa Coffey,Australia,P013,Tablet iPad,Electronics,5,600,2024-03-29
+98,107,Thomas Chen,USA,P010,Milk (1L),Grocery,3,2,2024-10-04
+99,131,Laura Payne,Pakistan,P003,T-Shirt,Fashion,5,25,2024-12-22
+100,194,Dr. Brittany Hammond,UK,P008,Air Conditioner,Home Appliance,4,500,2025-02-21
+101,154,Kayla Hardy,Germany,P007,Coffee Maker,Home Appliance,3,80,2023-10-24
+102,105,Todd Jones,Australia,P009,Apples (1kg),Grocery,1,3,2024-02-14
+103,146,Christine Phillips,Germany,P007,Coffee Maker,Home Appliance,4,80,2024-02-16
+104,147,Allison Lloyd,Pakistan,P010,Milk (1L),Grocery,2,2,2025-06-02
+105,145,Katherine Freeman,Pakistan,P006,Headphones Sony,Electronics,3,150,2025-04-30
+106,172,Jacob Clark,Canada,P011,Shoes Nike,Fashion,3,90,2023-09-17
+107,175,Amy Gray,Canada,P011,Shoes Nike,Fashion,2,90,2024-07-19
+108,154,Casey Austin,USA,P013,Tablet iPad,Electronics,1,600,2024-01-18
+109,163,Michael Lambert,Canada,P003,T-Shirt,Fashion,1,25,2025-05-17
+110,161,Benjamin Bailey,Canada,P010,Milk (1L),Grocery,5,2,2025-02-25
+111,154,Cassandra Ward,Germany,P004,Jeans,Fashion,4,40,2025-06-19
+112,142,Heather Hansen,Germany,P008,Air Conditioner,Home Appliance,4,500,2025-01-24
+113,121,Dawn Sims,Canada,P011,Shoes Nike,Fashion,2,90,2024-08-27
+114,148,Bryan York,Germany,P008,Air Conditioner,Home Appliance,1,500,2025-07-18
+115,178,Tammy Grant,Pakistan,P004,Jeans,Fashion,3,40,2024-09-26
+116,172,Hannah Williams,UK,P010,Milk (1L),Grocery,4,2,2025-01-23
+117,113,Christy Love,Germany,P005,Laptop Dell XPS,Electronics,1,1200,2024-10-14
+118,193,Jeremy Jackson,UK,P013,Tablet iPad,Electronics,3,600,2025-06-26
+119,123,Breanna Fields,Australia,P005,Laptop Dell XPS,Electronics,5,1200,2025-01-06
+120,132,Ashley Wood,Australia,P011,Shoes Nike,Fashion,4,90,2023-10-21
+121,128,Nicole Smith,Canada,P006,Headphones Sony,Electronics,5,150,2024-03-17
+122,124,Christy Benton,UK,P002,Samsung Galaxy S22,Electronics,2,850,2024-08-13
+123,151,Elizabeth Acevedo,Australia,P013,Tablet iPad,Electronics,5,600,2024-06-13
+124,137,Jenna Graham,India,P008,Air Conditioner,Home Appliance,2,500,2024-04-22
+125,139,Angela Dudley,UK,P005,Laptop Dell XPS,Electronics,5,1200,2024-08-27
+126,152,Kimberly Hughes,Australia,P005,Laptop Dell XPS,Electronics,2,1200,2023-08-26
+127,129,Brian Watson,Canada,P013,Tablet iPad,Electronics,2,600,2023-09-03
+128,151,Aaron Hernandez,UK,P004,Jeans,Fashion,1,40,2025-06-19
+129,143,Samuel Hunter,Canada,P001,iPhone 13,Electronics,2,999,2024-08-29
+130,159,Jessica Glenn,Pakistan,P013,Tablet iPad,Electronics,1,600,2024-07-27
+131,152,Daniel Tucker,Pakistan,P006,Headphones Sony,Electronics,3,150,2024-06-04
+132,200,Gabrielle Bailey,UK,P010,Milk (1L),Grocery,4,2,2025-04-04
+133,188,Tracey Diaz,UK,P005,Laptop Dell XPS,Electronics,5,1200,2024-09-07
+134,122,Mrs. Rachel Flowers DDS,Canada,P012,Backpack,Fashion,2,60,2023-10-23
+135,159,Joseph Davis,India,P006,Headphones Sony,Electronics,4,150,2024-06-05
+136,110,John Patton,USA,P003,T-Shirt,Fashion,3,25,2024-08-01
+137,150,Richard Rodriguez,UK,P014,Smartwatch,Electronics,5,200,2024-01-22
+138,186,David Harris Jr.,UK,P001,iPhone 13,Electronics,2,999,2023-10-18
+139,189,April Stone,Australia,P014,Smartwatch,Electronics,1,200,2024-01-17
+140,188,Kim Cervantes,Canada,P007,Coffee Maker,Home Appliance,1,80,2024-02-08
+141,107,Christy Gomez,Pakistan,P004,Jeans,Fashion,1,40,2025-02-04
+142,198,Diana Humphrey,Canada,P007,Coffee Maker,Home Appliance,1,80,2024-06-23
+143,101,Dr. Alexandra Mcpherson PhD,Germany,P008,Air Conditioner,Home Appliance,3,500,2024-02-09
+144,160,Jack Joseph,USA,P008,Air Conditioner,Home Appliance,1,500,2024-01-21
+145,121,Deborah Porter,Australia,P005,Laptop Dell XPS,Electronics,4,1200,2024-03-30
+146,127,Gary Harris,UK,P008,Air Conditioner,Home Appliance,1,500,2025-03-11
+147,154,Christopher Conway,USA,P006,Headphones Sony,Electronics,3,150,2023-12-12
+148,130,Theresa Mayo,Pakistan,P005,Laptop Dell XPS,Electronics,5,1200,2025-03-17
+149,148,Richard Andrews,USA,P004,Jeans,Fashion,3,40,2024-07-06
+150,117,Jasmine Miller,Canada,P004,Jeans,Fashion,5,40,2024-03-31
+151,125,Zachary Erickson,Canada,P013,Tablet iPad,Electronics,1,600,2024-11-25
+152,140,Lindsay Nelson,UK,P012,Backpack,Fashion,1,60,2024-05-05
+153,191,Dana Vega,Australia,P015,Refrigerator,Home Appliance,5,700,2023-08-27
+154,145,Melissa Thomas,India,P002,Samsung Galaxy S22,Electronics,3,850,2025-02-20
+155,167,David Ross,India,P011,Shoes Nike,Fashion,4,90,2025-06-06
+156,163,Troy Santiago,Germany,P014,Smartwatch,Electronics,2,200,2023-12-10
+157,125,Sean Robinson,Germany,P006,Headphones Sony,Electronics,1,150,2025-01-31
+158,168,Lawrence Mckay,India,P015,Refrigerator,Home Appliance,4,700,2025-04-24
+159,110,Gregory Arnold,Germany,P010,Milk (1L),Grocery,3,2,2024-09-26
+160,128,Ralph Zamora,Pakistan,P013,Tablet iPad,Electronics,2,600,2023-10-31
+161,138,Andrew Anthony,Canada,P001,iPhone 13,Electronics,2,999,2023-12-14
+162,141,Victoria Martinez,Canada,P009,Apples (1kg),Grocery,1,3,2025-04-14
+163,182,David Harrison,Pakistan,P006,Headphones Sony,Electronics,4,150,2025-07-28
+164,146,Laura Graham,UK,P014,Smartwatch,Electronics,5,200,2025-07-17
+165,100,Matthew Smith,Pakistan,P005,Laptop Dell XPS,Electronics,2,1200,2024-06-30
+166,197,Tyler Murphy,Pakistan,P014,Smartwatch,Electronics,3,200,2025-04-30
+167,105,Christopher Harmon,USA,P007,Coffee Maker,Home Appliance,1,80,2023-10-29
+168,160,Betty Brown,USA,P004,Jeans,Fashion,4,40,2025-06-16
+169,123,Nicholas Jackson,Canada,P006,Headphones Sony,Electronics,1,150,2023-12-29
+170,124,Gregory Edwards,UK,P010,Milk (1L),Grocery,1,2,2025-03-07
+171,108,Katherine Crosby,USA,P015,Refrigerator,Home Appliance,3,700,2025-02-10
+172,179,Ashley Christensen,UK,P011,Shoes Nike,Fashion,2,90,2025-02-01
+173,115,Daniel Everett,Australia,P012,Backpack,Fashion,4,60,2025-05-10
+174,197,Jennifer Porter,Australia,P010,Milk (1L),Grocery,3,2,2025-01-30
+175,114,Amy Massey,Australia,P006,Headphones Sony,Electronics,5,150,2024-04-10
+176,104,Kevin Stevens,Germany,P008,Air Conditioner,Home Appliance,5,500,2024-06-12
+177,107,Alexandra Elliott,Pakistan,P004,Jeans,Fashion,5,40,2025-04-22
+178,178,Matthew Marsh,Canada,P001,iPhone 13,Electronics,3,999,2024-09-16
+179,170,Brian Becker,Pakistan,P012,Backpack,Fashion,2,60,2024-06-30
+180,194,Andrew Clark,Australia,P005,Laptop Dell XPS,Electronics,2,1200,2023-12-18
+181,123,Ronald Mckenzie,Australia,P005,Laptop Dell XPS,Electronics,3,1200,2024-09-14
+182,111,Vicki Merritt,Pakistan,P014,Smartwatch,Electronics,5,200,2024-07-30
+183,135,Rachel Perry,Canada,P012,Backpack,Fashion,4,60,2024-01-28
+184,191,Jason Shelton,Pakistan,P014,Smartwatch,Electronics,3,200,2025-04-15
+185,100,Rose Rose,India,P014,Smartwatch,Electronics,2,200,2025-01-04
+186,122,Jimmy Briggs,Germany,P009,Apples (1kg),Grocery,3,3,2024-12-07
+187,151,Alejandra Ramirez,Germany,P006,Headphones Sony,Electronics,2,150,2024-12-27
+188,129,Crystal Jones,Germany,P011,Shoes Nike,Fashion,3,90,2025-05-21
+189,116,Dana Morgan,Australia,P012,Backpack,Fashion,1,60,2025-03-28
+190,123,Thomas Oconnell,India,P007,Coffee Maker,Home Appliance,4,80,2025-03-18
+191,194,Zachary Fry,Pakistan,P015,Refrigerator,Home Appliance,3,700,2024-06-05
+192,122,Clifford Heath,Pakistan,P010,Milk (1L),Grocery,3,2,2024-02-12
+193,186,John Smith,Germany,P005,Laptop Dell XPS,Electronics,5,1200,2025-05-28
+194,162,Nicole Moore,Australia,P011,Shoes Nike,Fashion,2,90,2024-04-25
+195,135,Joseph Thompson,Canada,P006,Headphones Sony,Electronics,5,150,2024-11-29
+196,132,Amy Jones,USA,P010,Milk (1L),Grocery,4,2,2024-12-30
+197,106,Gerald Johnston,Germany,P011,Shoes Nike,Fashion,3,90,2025-02-03
+198,125,Miguel Perry,Australia,P003,T-Shirt,Fashion,3,25,2025-07-08
+199,198,Brenda Diaz,Germany,P012,Backpack,Fashion,1,60,2023-09-06
+200,199,Jason Jimenez,Germany,P012,Backpack,Fashion,5,60,2024-01-29
+201,124,Benjamin Freeman,India,P004,Jeans,Fashion,1,40,2024-03-08
+202,121,Renee Ward,India,P006,Headphones Sony,Electronics,2,150,2025-03-23
+203,171,Larry Gates,Germany,P014,Smartwatch,Electronics,2,200,2023-12-23
+204,175,Sarah Moore,Australia,P008,Air Conditioner,Home Appliance,4,500,2024-04-14
+205,115,Erica Winters,USA,P007,Coffee Maker,Home Appliance,5,80,2024-04-26
+206,148,Amanda Sims,Canada,P009,Apples (1kg),Grocery,4,3,2024-09-25
+207,130,Michael Garza,Germany,P005,Laptop Dell XPS,Electronics,3,1200,2025-04-02
+208,165,James Powell,USA,P014,Smartwatch,Electronics,2,200,2024-04-27
+209,177,Diane Russell,Canada,P004,Jeans,Fashion,4,40,2025-01-21
+210,198,Tony Miller,India,P005,Laptop Dell XPS,Electronics,2,1200,2025-01-14
+211,154,Kylie Snyder,Canada,P003,T-Shirt,Fashion,3,25,2024-12-14
+212,107,Natasha Lozano,Canada,P011,Shoes Nike,Fashion,3,90,2025-05-16
+213,156,James Williams,USA,P013,Tablet iPad,Electronics,1,600,2024-12-10
+214,147,Rachael Martin,UK,P001,iPhone 13,Electronics,1,999,2024-12-03
+215,152,Mary Green,USA,P010,Milk (1L),Grocery,5,2,2025-03-19
+216,200,Amanda Boyle,USA,P008,Air Conditioner,Home Appliance,5,500,2024-09-14
+217,184,Crystal Anderson,Australia,P004,Jeans,Fashion,4,40,2025-07-31
+218,187,Nicole Alvarez,Australia,P014,Smartwatch,Electronics,4,200,2024-10-04
+219,157,Jason Tran,UK,P002,Samsung Galaxy S22,Electronics,4,850,2024-12-04
+220,114,Jennifer Johnson,Australia,P005,Laptop Dell XPS,Electronics,4,1200,2024-03-21
+221,137,Paul Diaz,India,P010,Milk (1L),Grocery,1,2,2024-01-19
+222,126,Michael Smith,Australia,P015,Refrigerator,Home Appliance,5,700,2024-01-05
+223,140,Rachel Aguilar,Germany,P007,Coffee Maker,Home Appliance,4,80,2024-07-22
+224,142,Marie Hall,India,P014,Smartwatch,Electronics,5,200,2025-03-03
+225,183,Daniel Armstrong,Canada,P008,Air Conditioner,Home Appliance,1,500,2024-10-30
+226,110,Dylan Cruz,Canada,P007,Coffee Maker,Home Appliance,3,80,2025-06-07
+227,192,Samuel Rivera,India,P009,Apples (1kg),Grocery,3,3,2024-04-09
+228,194,Heidi Drake,USA,P013,Tablet iPad,Electronics,3,600,2024-02-05
+229,153,Nancy Garcia,UK,P006,Headphones Sony,Electronics,3,150,2025-05-18
+230,155,Rachel Riley,Germany,P006,Headphones Sony,Electronics,1,150,2024-02-13
+231,143,Eric Campbell,Pakistan,P013,Tablet iPad,Electronics,2,600,2024-03-12
+232,138,Shelby Montes,USA,P013,Tablet iPad,Electronics,2,600,2024-01-11
+233,130,Bryan Evans,USA,P002,Samsung Galaxy S22,Electronics,3,850,2025-01-14
+234,116,Fernando Craig,India,P004,Jeans,Fashion,1,40,2024-01-18
+235,122,Kristen Scott MD,Canada,P003,T-Shirt,Fashion,2,25,2025-03-26
+236,169,Joseph Downs DDS,Canada,P007,Coffee Maker,Home Appliance,4,80,2024-11-01
+237,116,John Snow,Pakistan,P012,Backpack,Fashion,1,60,2025-05-10
+238,130,Nancy Andrade,USA,P003,T-Shirt,Fashion,5,25,2025-06-05
+239,177,Eric Wilson,USA,P006,Headphones Sony,Electronics,5,150,2025-04-13
+240,147,Julia Deleon,Germany,P009,Apples (1kg),Grocery,3,3,2024-07-09
+241,165,Andrew Palmer,Pakistan,P006,Headphones Sony,Electronics,5,150,2025-07-27
+242,152,Alejandro Carey,Canada,P012,Backpack,Fashion,3,60,2024-12-06
+243,152,Tammy Fitzgerald,Pakistan,P003,T-Shirt,Fashion,3,25,2024-02-20
+244,178,Richard Martin,USA,P002,Samsung Galaxy S22,Electronics,3,850,2023-08-27
+245,184,Michael Garcia,India,P010,Milk (1L),Grocery,3,2,2023-10-03
+246,183,James Campbell,Canada,P002,Samsung Galaxy S22,Electronics,3,850,2025-03-09
+247,197,Sharon Lamb,USA,P014,Smartwatch,Electronics,5,200,2025-03-14
+248,157,James Torres,UK,P003,T-Shirt,Fashion,4,25,2024-01-27
+249,141,Jason Franklin,USA,P010,Milk (1L),Grocery,4,2,2024-04-02
+250,121,Kelly Glenn,Germany,P015,Refrigerator,Home Appliance,1,700,2024-10-24
+251,117,Kristen Fisher,India,P008,Air Conditioner,Home Appliance,1,500,2024-09-03
+252,184,Samantha Martin,Germany,P003,T-Shirt,Fashion,3,25,2025-06-24
+253,191,Samantha Santana,USA,P015,Refrigerator,Home Appliance,4,700,2024-03-03
+254,187,Chloe Mills,Pakistan,P011,Shoes Nike,Fashion,3,90,2024-04-26
+255,200,Edward Powell,UK,P003,T-Shirt,Fashion,4,25,2025-05-21
+256,105,Joan Petersen,Pakistan,P009,Apples (1kg),Grocery,3,3,2024-08-12
+257,172,Lynn Daniels,India,P003,T-Shirt,Fashion,3,25,2025-04-25
+258,116,Mark Rodriguez,India,P004,Jeans,Fashion,4,40,2025-01-15
+259,116,Melissa Fleming,USA,P008,Air Conditioner,Home Appliance,5,500,2025-04-28
+260,167,Garrett Cruz,Canada,P012,Backpack,Fashion,2,60,2024-12-30
+261,197,Kimberly Smith,Germany,P010,Milk (1L),Grocery,2,2,2025-06-27
+262,132,Deanna Rodriguez,India,P007,Coffee Maker,Home Appliance,2,80,2023-11-26
+263,108,Jennifer Pierce,Australia,P007,Coffee Maker,Home Appliance,4,80,2023-09-01
+264,176,Robert Smith,Canada,P013,Tablet iPad,Electronics,5,600,2024-01-02
+265,199,Ryan Perkins,UK,P004,Jeans,Fashion,2,40,2024-11-04
+266,199,Barbara Lin,Pakistan,P013,Tablet iPad,Electronics,4,600,2024-01-15
+267,173,Thomas Adams,Germany,P009,Apples (1kg),Grocery,5,3,2024-04-28
+268,168,Brian Cochran,Australia,P005,Laptop Dell XPS,Electronics,5,1200,2025-05-14
+269,102,Chad Robinson,USA,P013,Tablet iPad,Electronics,4,600,2024-09-13
+270,111,Teresa Gilmore,Pakistan,P004,Jeans,Fashion,4,40,2024-05-09
+271,195,Julie Harris,USA,P001,iPhone 13,Electronics,1,999,2023-12-26
+272,184,James Powell,Pakistan,P003,T-Shirt,Fashion,2,25,2024-05-21
+273,109,Edward Wallace,Germany,P004,Jeans,Fashion,1,40,2023-12-28
+274,155,Jacob Evans,Canada,P015,Refrigerator,Home Appliance,5,700,2024-06-27
+275,169,Monica Potter,Canada,P013,Tablet iPad,Electronics,4,600,2025-04-08
+276,103,Bonnie Washington,Pakistan,P015,Refrigerator,Home Appliance,1,700,2024-06-30
+277,139,Madeline Day,UK,P012,Backpack,Fashion,5,60,2025-04-25
+278,117,Blake Powell,Pakistan,P009,Apples (1kg),Grocery,2,3,2025-02-19
+279,128,Mr. Scott Ballard Jr.,UK,P004,Jeans,Fashion,4,40,2023-12-17
+280,178,Margaret Stephens,USA,P009,Apples (1kg),Grocery,4,3,2024-05-05
+281,149,Calvin Santiago,USA,P011,Shoes Nike,Fashion,1,90,2023-09-03
+282,111,Michael Waters,Pakistan,P014,Smartwatch,Electronics,3,200,2024-12-07
+283,125,Dwayne Hernandez,Germany,P009,Apples (1kg),Grocery,3,3,2024-12-21
+284,163,Daniel Wilkerson,UK,P004,Jeans,Fashion,2,40,2025-05-19
+285,186,Donald Manning,Australia,P004,Jeans,Fashion,1,40,2023-10-11
+286,101,Robert Mason,Australia,P015,Refrigerator,Home Appliance,4,700,2025-07-10
+287,180,Crystal Jordan,India,P015,Refrigerator,Home Appliance,4,700,2025-05-05
+288,122,Rebecca Tyler,USA,P013,Tablet iPad,Electronics,1,600,2024-04-05
+289,171,Lisa Weiss,Pakistan,P006,Headphones Sony,Electronics,1,150,2023-09-21
+290,197,Maria Smith,Pakistan,P008,Air Conditioner,Home Appliance,3,500,2025-07-01
+291,124,Beth Johnson,Pakistan,P002,Samsung Galaxy S22,Electronics,4,850,2023-10-02
+292,152,Beth Holland,UK,P011,Shoes Nike,Fashion,3,90,2025-05-06
+293,167,Kelsey Beard,Australia,P004,Jeans,Fashion,3,40,2025-01-14
+294,181,James Petty,USA,P009,Apples (1kg),Grocery,4,3,2024-04-17
+295,103,Sabrina Fowler,UK,P010,Milk (1L),Grocery,5,2,2023-10-06
+296,154,Jennifer Brown,Canada,P006,Headphones Sony,Electronics,4,150,2024-10-30
+297,149,Shawna Thomas,Canada,P005,Laptop Dell XPS,Electronics,1,1200,2024-02-19
+298,124,Eric Newton,Australia,P013,Tablet iPad,Electronics,4,600,2024-03-25
+299,126,Melanie Thompson,Australia,P004,Jeans,Fashion,4,40,2024-02-07
+300,110,Emily Peterson,Germany,P008,Air Conditioner,Home Appliance,5,500,2024-03-10
+301,159,Robin Wright,Canada,P013,Tablet iPad,Electronics,3,600,2024-04-10
+302,126,Daniel Howard,India,P005,Laptop Dell XPS,Electronics,1,1200,2025-02-18
+303,146,Courtney Lindsey,USA,P012,Backpack,Fashion,4,60,2025-07-02
+304,121,Amanda Roberson,India,P009,Apples (1kg),Grocery,2,3,2024-04-08
+305,110,Logan Schmitt,Pakistan,P007,Coffee Maker,Home Appliance,4,80,2025-03-10
+306,155,Patricia Wise,Pakistan,P015,Refrigerator,Home Appliance,4,700,2025-03-25
+307,181,Nicolas Juarez MD,Canada,P003,T-Shirt,Fashion,1,25,2025-07-27
+308,186,Rhonda Graham,India,P001,iPhone 13,Electronics,1,999,2023-10-30
+309,110,Alan Rush,UK,P013,Tablet iPad,Electronics,3,600,2023-11-23
+310,123,Chris Rich,Pakistan,P003,T-Shirt,Fashion,3,25,2024-11-04
+311,138,Casey Davenport,Germany,P014,Smartwatch,Electronics,2,200,2024-11-20
+312,173,Timothy Washington,UK,P007,Coffee Maker,Home Appliance,4,80,2024-05-11
+313,123,Melody Graham,India,P006,Headphones Sony,Electronics,5,150,2023-10-27
+314,116,Adam Jackson,USA,P013,Tablet iPad,Electronics,3,600,2023-09-08
+315,136,Peter Phillips,Germany,P005,Laptop Dell XPS,Electronics,3,1200,2023-10-20
+316,108,Susan Dyer,India,P009,Apples (1kg),Grocery,3,3,2023-11-08
+317,182,Kristin Wolfe,India,P014,Smartwatch,Electronics,5,200,2024-06-07
+318,125,Jeremiah Atkins,India,P012,Backpack,Fashion,1,60,2024-02-18
+319,135,Raymond Hart,Canada,P008,Air Conditioner,Home Appliance,3,500,2025-03-12
+320,135,Glenda Delacruz,Canada,P009,Apples (1kg),Grocery,3,3,2024-03-20
+321,152,William Peterson,Germany,P006,Headphones Sony,Electronics,1,150,2025-04-16
+322,183,Travis Gonzalez,USA,P012,Backpack,Fashion,3,60,2024-03-17
+323,122,Raymond White,UK,P014,Smartwatch,Electronics,3,200,2025-04-30
+324,169,Stephen Benson,Australia,P015,Refrigerator,Home Appliance,4,700,2025-08-23
+325,193,Amy Craig,Canada,P006,Headphones Sony,Electronics,3,150,2024-04-11
+326,157,Glenn Leonard,USA,P003,T-Shirt,Fashion,3,25,2024-09-10
+327,167,Nicholas Jones,Germany,P011,Shoes Nike,Fashion,3,90,2024-06-10
+328,117,Jason Patel,India,P014,Smartwatch,Electronics,5,200,2025-07-04
+329,152,Eric Taylor MD,USA,P011,Shoes Nike,Fashion,1,90,2024-10-22
+330,156,Justin Vazquez,Australia,P006,Headphones Sony,Electronics,3,150,2024-03-10
+331,107,Christopher Benson,USA,P001,iPhone 13,Electronics,1,999,2023-10-17
+332,148,Chris Adams,India,P006,Headphones Sony,Electronics,1,150,2025-04-13
+333,141,Shawn Williams,USA,P001,iPhone 13,Electronics,5,999,2023-09-21
+334,187,William Alexander,Germany,P001,iPhone 13,Electronics,4,999,2023-12-28
+335,185,Beverly Martinez,Canada,P001,iPhone 13,Electronics,3,999,2024-10-20
+336,103,Samuel Archer,Pakistan,P005,Laptop Dell XPS,Electronics,1,1200,2023-09-03
+337,193,Carlos Bishop,Pakistan,P009,Apples (1kg),Grocery,1,3,2023-12-28
+338,153,Lori Ross,Australia,P005,Laptop Dell XPS,Electronics,3,1200,2024-09-18
+339,128,Patricia Archer,India,P009,Apples (1kg),Grocery,4,3,2024-08-09
+340,174,Caitlin Frost,India,P011,Shoes Nike,Fashion,1,90,2024-01-29
+341,187,Justin Mccoy,Pakistan,P010,Milk (1L),Grocery,4,2,2024-01-22
+342,103,Alex Reynolds,Germany,P004,Jeans,Fashion,2,40,2024-09-02
+343,178,Kaitlyn Oconnell,India,P001,iPhone 13,Electronics,3,999,2023-12-18
+344,117,Raymond Lewis,UK,P008,Air Conditioner,Home Appliance,2,500,2024-06-16
+345,159,Bradley Alvarez,Canada,P003,T-Shirt,Fashion,4,25,2024-02-11
+346,192,Kevin Jackson,UK,P009,Apples (1kg),Grocery,5,3,2024-10-11
+347,139,Mary Simmons,Germany,P009,Apples (1kg),Grocery,4,3,2024-12-08
+348,194,Frederick Smith,USA,P008,Air Conditioner,Home Appliance,1,500,2023-10-23
+349,193,John Reed,India,P009,Apples (1kg),Grocery,4,3,2023-12-02
+350,156,Christina Trevino,Germany,P005,Laptop Dell XPS,Electronics,5,1200,2025-01-27
+351,109,Alexander Robinson,UK,P010,Milk (1L),Grocery,1,2,2023-08-30
+352,177,Kathleen Ryan,UK,P010,Milk (1L),Grocery,1,2,2023-10-02
+353,146,Benjamin Parker,India,P002,Samsung Galaxy S22,Electronics,5,850,2024-04-12
+354,187,Travis Lewis,Australia,P015,Refrigerator,Home Appliance,1,700,2025-05-19
+355,138,Warren Ramos,Australia,P010,Milk (1L),Grocery,3,2,2023-11-03
+356,176,Stacey Allen,Germany,P007,Coffee Maker,Home Appliance,4,80,2024-01-23
+357,166,Andrew Smith,Germany,P008,Air Conditioner,Home Appliance,5,500,2025-07-11
+358,113,Brandy Carrillo,Canada,P006,Headphones Sony,Electronics,3,150,2023-09-09
+359,197,John Clark,UK,P011,Shoes Nike,Fashion,3,90,2023-12-12
+360,153,David Peterson,Germany,P007,Coffee Maker,Home Appliance,4,80,2023-12-16
+361,186,Emily Miller,Australia,P013,Tablet iPad,Electronics,2,600,2024-07-14
+362,183,Rachel Gomez,India,P010,Milk (1L),Grocery,4,2,2024-03-25
+363,130,Michael Flores,Pakistan,P003,T-Shirt,Fashion,2,25,2024-12-06
+364,152,Robert Bryan,Pakistan,P001,iPhone 13,Electronics,1,999,2024-10-04
+365,155,Zachary French,Pakistan,P015,Refrigerator,Home Appliance,4,700,2024-08-11
+366,154,Dr. Lauren Hawkins DVM,India,P002,Samsung Galaxy S22,Electronics,1,850,2024-06-11
+367,116,William Davis,USA,P012,Backpack,Fashion,5,60,2024-02-09
+368,173,David Andrews,Canada,P008,Air Conditioner,Home Appliance,2,500,2024-10-02
+369,100,Michelle Parsons,Australia,P006,Headphones Sony,Electronics,1,150,2023-12-22
+370,184,Luis Campbell,Canada,P004,Jeans,Fashion,2,40,2025-05-02
+371,135,Vanessa Walker,India,P007,Coffee Maker,Home Appliance,2,80,2023-09-08
+372,152,Alicia Fry,India,P015,Refrigerator,Home Appliance,1,700,2025-07-24
+373,196,Amy Martinez,USA,P004,Jeans,Fashion,1,40,2024-12-09
+374,187,Maurice Miller,India,P013,Tablet iPad,Electronics,4,600,2024-07-29
+375,101,Mrs. Kathleen Fitzgerald,USA,P004,Jeans,Fashion,4,40,2024-10-08
+376,188,Jeremy Li,Canada,P011,Shoes Nike,Fashion,1,90,2024-07-31
+377,152,Dawn Hayes,USA,P010,Milk (1L),Grocery,5,2,2023-10-27
+378,100,Vincent Jones,Germany,P011,Shoes Nike,Fashion,2,90,2024-08-25
+379,153,Michael Wagner,India,P009,Apples (1kg),Grocery,3,3,2023-09-27
+380,154,Jody Grant,UK,P010,Milk (1L),Grocery,2,2,2024-12-29
+381,151,Samantha Rhodes,USA,P012,Backpack,Fashion,5,60,2025-04-26
+382,116,Cheryl Watson,Germany,P008,Air Conditioner,Home Appliance,4,500,2023-10-26
+383,172,Kevin Diaz,USA,P014,Smartwatch,Electronics,3,200,2025-01-11
+384,170,Denise Thompson,USA,P010,Milk (1L),Grocery,3,2,2025-01-22
+385,123,April Mahoney,Pakistan,P013,Tablet iPad,Electronics,4,600,2024-11-27
+386,119,Bonnie Kramer,India,P007,Coffee Maker,Home Appliance,2,80,2024-06-16
+387,192,Jessica Jimenez,USA,P013,Tablet iPad,Electronics,3,600,2024-08-31
+388,200,Kyle Brandt,Pakistan,P014,Smartwatch,Electronics,2,200,2024-11-29
+389,191,Adrienne Thomas,Pakistan,P009,Apples (1kg),Grocery,3,3,2024-12-16
+390,109,Franklin Hansen,India,P006,Headphones Sony,Electronics,5,150,2025-04-26
+391,114,Teresa Castro,Australia,P007,Coffee Maker,Home Appliance,2,80,2024-02-03
+392,185,Mark Jackson,Australia,P012,Backpack,Fashion,2,60,2024-03-11
+393,103,Edward Robinson,Germany,P001,iPhone 13,Electronics,5,999,2024-03-11
+394,164,Dr. Casey Wright,Canada,P005,Laptop Dell XPS,Electronics,2,1200,2024-05-26
+395,113,Andrea Wood,UK,P004,Jeans,Fashion,4,40,2024-09-09
+396,120,Carl Roberson,Australia,P015,Refrigerator,Home Appliance,5,700,2024-06-18
+397,116,Danielle Miranda,Canada,P008,Air Conditioner,Home Appliance,2,500,2025-01-29
+398,153,Briana King,India,P014,Smartwatch,Electronics,1,200,2025-05-09
+399,132,Sheila Herrera,Canada,P014,Smartwatch,Electronics,1,200,2023-09-02
+400,182,Matthew Keller DDS,Canada,P012,Backpack,Fashion,1,60,2024-01-07
+401,102,Joseph Ray,Australia,P014,Smartwatch,Electronics,1,200,2024-11-07
+402,162,Courtney Hill,India,P007,Coffee Maker,Home Appliance,1,80,2023-12-31
+403,167,Todd Phillips,UK,P005,Laptop Dell XPS,Electronics,2,1200,2025-01-30
+404,158,Michelle Wagner,USA,P002,Samsung Galaxy S22,Electronics,4,850,2025-04-11
+405,154,Angela Reynolds,Canada,P001,iPhone 13,Electronics,1,999,2025-04-28
+406,101,Anthony Tran,UK,P011,Shoes Nike,Fashion,5,90,2024-05-07
+407,160,Randy Bradley,USA,P009,Apples (1kg),Grocery,2,3,2023-12-24
+408,194,Brooke George,India,P014,Smartwatch,Electronics,3,200,2024-07-29
+409,158,Brian Hernandez,UK,P003,T-Shirt,Fashion,5,25,2024-01-20
+410,147,Justin Buckley,USA,P008,Air Conditioner,Home Appliance,4,500,2024-07-04
+411,118,Heather Ayala,UK,P015,Refrigerator,Home Appliance,3,700,2024-11-15
+412,182,Kimberly Grimes,Canada,P006,Headphones Sony,Electronics,4,150,2023-12-16
+413,112,April Moore,Germany,P007,Coffee Maker,Home Appliance,3,80,2025-04-23
+414,114,Victoria Myers,UK,P002,Samsung Galaxy S22,Electronics,1,850,2025-05-11
+415,178,Jennifer White,USA,P001,iPhone 13,Electronics,4,999,2024-09-07
+416,123,Bryan Summers,Australia,P006,Headphones Sony,Electronics,2,150,2024-06-27
+417,134,Jeanne Harper,Canada,P006,Headphones Sony,Electronics,4,150,2023-10-07
+418,183,Samuel Baker,Pakistan,P009,Apples (1kg),Grocery,1,3,2024-04-04
+419,133,Charles Alvarado,USA,P008,Air Conditioner,Home Appliance,2,500,2025-02-14
+420,113,Kevin Hurley MD,USA,P014,Smartwatch,Electronics,4,200,2024-09-17
+421,199,Lindsey Harrison,USA,P012,Backpack,Fashion,4,60,2025-03-19
+422,193,Jason Gonzalez,Australia,P011,Shoes Nike,Fashion,5,90,2024-02-14
+423,145,Keith Cabrera,Germany,P014,Smartwatch,Electronics,3,200,2024-03-19
+424,161,Richard Snyder,India,P009,Apples (1kg),Grocery,1,3,2023-10-15
+425,122,Misty Edwards,Germany,P001,iPhone 13,Electronics,5,999,2025-07-24
+426,119,Madison Pennington,Canada,P015,Refrigerator,Home Appliance,3,700,2024-01-26
+427,139,Heather Freeman,Canada,P002,Samsung Galaxy S22,Electronics,2,850,2023-10-09
+428,163,Jillian Horton,Pakistan,P008,Air Conditioner,Home Appliance,4,500,2023-12-31
+429,125,Amanda Henry,Australia,P006,Headphones Sony,Electronics,4,150,2025-01-14
+430,192,Shawn Walker,India,P015,Refrigerator,Home Appliance,4,700,2023-10-01
+431,153,Brendan Howell,UK,P008,Air Conditioner,Home Appliance,2,500,2025-04-12
+432,144,Barry Casey,India,P013,Tablet iPad,Electronics,4,600,2025-03-19
+433,103,Veronica Sloan,Canada,P015,Refrigerator,Home Appliance,4,700,2025-03-07
+434,100,Sarah Steele,Germany,P007,Coffee Maker,Home Appliance,3,80,2024-01-06
+435,190,Sherry Mueller,USA,P011,Shoes Nike,Fashion,2,90,2025-04-16
+436,105,Tara Rodriguez,USA,P004,Jeans,Fashion,5,40,2024-07-13
+437,176,Jessica Villa,Pakistan,P001,iPhone 13,Electronics,5,999,2024-05-30
+438,135,Brianna Mcmillan,Canada,P011,Shoes Nike,Fashion,3,90,2025-04-24
+439,176,Steven Smith,Canada,P009,Apples (1kg),Grocery,5,3,2025-01-24
+440,176,Stephanie Smith,Pakistan,P003,T-Shirt,Fashion,1,25,2025-01-11
+441,178,Kara Anderson,Australia,P008,Air Conditioner,Home Appliance,2,500,2024-03-04
+442,126,Cynthia Erickson,Pakistan,P014,Smartwatch,Electronics,1,200,2024-05-05
+443,133,Courtney Thompson,Canada,P004,Jeans,Fashion,5,40,2024-05-06
+444,188,Jay Beard,Canada,P008,Air Conditioner,Home Appliance,3,500,2023-10-10
+445,106,Spencer Johnson,Australia,P003,T-Shirt,Fashion,5,25,2025-07-22
+446,134,Terry Pope,Pakistan,P013,Tablet iPad,Electronics,3,600,2024-01-30
+447,105,Dorothy Miranda,Pakistan,P005,Laptop Dell XPS,Electronics,1,1200,2024-10-18
+448,123,Brent Anderson,USA,P012,Backpack,Fashion,4,60,2024-11-13
+449,158,Erik Hawkins,UK,P010,Milk (1L),Grocery,2,2,2024-05-17
+450,102,Heather Murillo,Pakistan,P001,iPhone 13,Electronics,3,999,2025-01-28
+451,142,Samuel Wolf,Australia,P011,Shoes Nike,Fashion,3,90,2025-01-14
+452,144,Leah Mueller,India,P007,Coffee Maker,Home Appliance,5,80,2024-05-28
+453,135,Lauren Dillon,Canada,P013,Tablet iPad,Electronics,2,600,2024-07-09
+454,107,Anita Rodriguez,Pakistan,P001,iPhone 13,Electronics,2,999,2025-06-03
+455,100,Joseph Coleman,UK,P015,Refrigerator,Home Appliance,1,700,2024-01-20
+456,113,Nicholas Mckinney,USA,P003,T-Shirt,Fashion,3,25,2025-02-28
+457,159,Monica Dean,Australia,P010,Milk (1L),Grocery,1,2,2025-07-04
+458,177,Kimberly Sandoval,Germany,P014,Smartwatch,Electronics,3,200,2024-05-26
+459,179,Angela Gutierrez,UK,P005,Laptop Dell XPS,Electronics,3,1200,2025-06-13
+460,183,Anthony Baird,Canada,P008,Air Conditioner,Home Appliance,2,500,2024-03-11
+461,185,Kevin Rodriguez,Pakistan,P002,Samsung Galaxy S22,Electronics,2,850,2024-11-10
+462,157,Michelle Bush,Germany,P003,T-Shirt,Fashion,1,25,2024-02-13
+463,198,Terry Fernandez,Pakistan,P006,Headphones Sony,Electronics,5,150,2025-08-04
+464,101,Sharon Fitzgerald,Pakistan,P014,Smartwatch,Electronics,3,200,2025-02-23
+465,121,Jonathan Lee,Pakistan,P004,Jeans,Fashion,1,40,2024-04-10
+466,191,Robin Pruitt,Australia,P011,Shoes Nike,Fashion,1,90,2024-05-27
+467,195,Brittany Ramsey,Germany,P014,Smartwatch,Electronics,5,200,2025-04-05
+468,115,David Rivera,Pakistan,P011,Shoes Nike,Fashion,2,90,2024-09-03
+469,102,Jason Andrade,Canada,P002,Samsung Galaxy S22,Electronics,1,850,2023-09-30
+470,177,Timothy Rowland,Germany,P006,Headphones Sony,Electronics,3,150,2024-07-25
+471,182,Cole Osborn,Canada,P006,Headphones Sony,Electronics,5,150,2025-04-21
+472,189,Jamie Johnson,Germany,P002,Samsung Galaxy S22,Electronics,5,850,2024-10-02
+473,124,Robert Horton,Germany,P006,Headphones Sony,Electronics,3,150,2024-10-26
+474,111,Samantha Davis,Germany,P008,Air Conditioner,Home Appliance,2,500,2024-03-18
+475,198,Victor Jacobs,Germany,P005,Laptop Dell XPS,Electronics,1,1200,2024-04-06
+476,115,John Estes,Australia,P009,Apples (1kg),Grocery,1,3,2024-01-22
+477,164,Pamela Friedman,UK,P009,Apples (1kg),Grocery,1,3,2024-11-01
+478,164,Joseph Bridges,Germany,P004,Jeans,Fashion,3,40,2023-12-09
+479,156,James Fields,UK,P008,Air Conditioner,Home Appliance,1,500,2024-07-20
+480,106,Ryan Craig,Canada,P001,iPhone 13,Electronics,4,999,2024-10-04
+481,198,Vicki Hines,Australia,P010,Milk (1L),Grocery,5,2,2025-07-30
+482,158,Dennis Hamilton,USA,P012,Backpack,Fashion,1,60,2025-03-30
+483,130,Donald Garcia,Australia,P005,Laptop Dell XPS,Electronics,2,1200,2024-12-16
+484,104,Thomas Smith,Canada,P005,Laptop Dell XPS,Electronics,4,1200,2025-01-16
+485,113,Gloria Brown,Canada,P008,Air Conditioner,Home Appliance,3,500,2024-08-25
+486,127,Clayton Mendez,Australia,P014,Smartwatch,Electronics,4,200,2025-05-13
+487,105,Lauren Park,Australia,P010,Milk (1L),Grocery,2,2,2024-12-20
+488,149,Ray Evans,Pakistan,P006,Headphones Sony,Electronics,3,150,2025-08-05
+489,165,Deborah Mitchell,Canada,P011,Shoes Nike,Fashion,4,90,2024-01-31
+490,180,Amy Proctor,India,P001,iPhone 13,Electronics,3,999,2024-11-27
+491,144,Jack Baker,Australia,P005,Laptop Dell XPS,Electronics,3,1200,2024-12-29
+492,153,Brittany Hicks,USA,P011,Shoes Nike,Fashion,1,90,2025-06-05
+493,117,Patrick Johnson,Canada,P001,iPhone 13,Electronics,5,999,2023-09-07
+494,150,Krista Grant,India,P004,Jeans,Fashion,2,40,2025-04-23
+495,143,Charlotte Jensen,UK,P006,Headphones Sony,Electronics,1,150,2025-04-11
+496,186,Mindy Davis,Pakistan,P006,Headphones Sony,Electronics,1,150,2024-10-15
+497,162,Gregory Chapman,Australia,P010,Milk (1L),Grocery,1,2,2024-05-30
+498,171,Zachary Cervantes,UK,P002,Samsung Galaxy S22,Electronics,2,850,2024-10-14
+499,149,Laura Miller,Australia,P012,Backpack,Fashion,1,60,2023-09-17
+500,184,Shannon Hernandez,Australia,P002,Samsung Galaxy S22,Electronics,2,850,2023-09-13
